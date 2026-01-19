@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Front-End Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="quiz-container">
+  <h3 id="question">Question will appear</h3>
+
+  <div class="options">
+    <label>
+      <input type="radio" name="answer" value="0">
+      <span id="opt0">Option 1</span>
+    </label>
+
+    <label>
+      <input type="radio" name="answer" value="1">
+      <span id="opt1">Option 2</span>
+    </label>
+
+    <label>
+      <input type="radio" name="answer" value="2">
+      <span id="opt2">Option 3</span>
+    </label>
+
+    <label>
+      <input type="radio" name="answer" value="3">
+      <span id="opt3">Option 4</span>
+    </label>
+  </div>
+
+  <button onclick="nextQuestion()">Next</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
